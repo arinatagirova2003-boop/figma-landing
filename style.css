@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --section-bg: #F8FAFC;
+  --card-bg: #FFFFFF;
+  --title-color: #1F2937;
+  --text-color: #64748B;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: 'Roboto', sans-serif; }
+
+.features {
+  padding: 60px 0;
+  background-color: var(--section-bg);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.features__title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--title-color);
+}
+
+.features__desc {
+  text-align: center;
+  color: var(--text-color);
+  margin-top: 12px;
+}
+
+/* CSS Grid — три колонки */
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.feature-card img {
+  width: 56px;
+  height: 56px;
+}
+
+.feature-card h3 {
+  margin: 16px 0 8px;
+  font-size: 20px;
+  color: var(--title-color);
+}
+
+.feature-card p {
+  color: var(--text-color);
+}
+
+/* Адаптивність */
+@media (max-width: 900px) {
+  .features__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .features__grid { grid-template-columns: 1fr; }
+}
